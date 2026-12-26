@@ -25,11 +25,11 @@ npm start
 3. Entre em https://vercel.com/new e importe o repositório.
 4. Framework Preset: Next.js (detecção automática).
 5. Deploy.
-6. Depois de registrar o domínio, configure o domínio no painel da Vercel e crie a variável de ambiente `NEXT_PUBLIC_SITE_URL` com a URL definitiva, por exemplo `https://www.seudominio.com.br`.
+6. Depois de registrar o domínio, configure o domínio no painel da Vercel e crie a variável de ambiente `NEXT_PUBLIC_SITE_URL` com a URL definitiva, por exemplo `https://policlinicasaojose.com.br`.
 7. Faça novo deploy após configurar o domínio.
 
 ## Antes de publicar — checklist obrigatório
-- Registrar o domínio desejado e substituir `https://www.seudominio.com.br` pela URL oficial.
+- Registrar o domínio desejado e substituir `https://policlinicasaojose.com.br` pela URL oficial.
 - Confirmar endereço, telefone, WhatsApp e horários de funcionamento.
 - Confirmar com a equipe a disponibilidade atual das especialidades e dos profissionais.
 - Revisar os textos e credenciais profissionais (CRM/CRP) antes da publicação.
