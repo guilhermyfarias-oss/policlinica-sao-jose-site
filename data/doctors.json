@@ -1,0 +1,75 @@
+[
+  {
+    "name": "Safira Ribeiro",
+    "role": "Psicóloga",
+    "registration": "CRP-13/7448",
+    "initials": "SR",
+    "bio": "Graduada em Psicologia pela Universidade Federal da Paraíba (UFPB), Safira Ribeiro atua no cuidado à saúde emocional, oferecendo acolhimento, escuta profissional e acompanhamento psicológico, respeitando a individualidade e as necessidades de cada pessoa.",
+    "areas": [
+      "Psicologia"
+    ],
+    "photo": "safira"
+  },
+  {
+    "name": "Dr. Djalma Bento Fernandes Júnior",
+    "role": "Médico",
+    "registration": "CRM/PB 3874",
+    "initials": "DF",
+    "bio": "Médico com atuação nas áreas de Ortopedia e Traumatologia e Clínica Médica. Seu atendimento contempla a avaliação e o cuidado de questões relacionadas à saúde musculoesquelética, como dores nas articulações, problemas na coluna, desconfortos musculares e outras condições que podem afetar a mobilidade e o bem-estar.",
+    "areas": [
+      "Ortopedia e Traumatologia",
+      "Clínica Médica"
+    ],
+    "photo": "junior"
+  },
+  {
+    "name": "Dra. Marcella Teixeira César Diniz",
+    "role": "Médica",
+    "registration": "CRM/PB 12609",
+    "initials": "MT",
+    "bio": "Graduada em Medicina pela Universidade Federal da Paraíba (UFPB), a Dra. Marcella dedica sua atuação à Pediatria, cuidando da saúde infantil, acompanhando as necessidades das crianças e orientando as famílias.",
+    "areas": [
+      "Pediatria"
+    ],
+    "photo": "marcella"
+  },
+  {
+    "name": "Dr. Matheus Filipe Jurema Furtado Alves",
+    "role": "Médico",
+    "registration": "CRM/PB 11898",
+    "initials": "MF",
+    "bio": "Formado em Medicina pela Faculdade de Ciências Médicas da Paraíba, com formação em Psiquiatria pela Universidade Candido Mendes, atua no cuidado à saúde mental e na atenção integral à saúde.",
+    "areas": [
+      "Psiquiatria",
+      "Medicina de Família e Comunidade"
+    ],
+    "photo": "matheus"
+  },
+  {
+    "name": "Dr. Djalma Bento Fernandes Neto",
+    "role": "Médico",
+    "registration": "CRM/PB 18285",
+    "initials": "DN",
+    "bio": "Profissional com atuação em Clínica Geral, Saúde Mental e Estratégia de Saúde da Família.",
+    "areas": [
+      "Clínica Geral",
+      "Saúde Mental",
+      "Estratégia de Saúde da Família"
+    ],
+    "photo": "neto"
+  },
+  {
+    "name": "Dr. Francisco Richard Nixon de Macedo Campos",
+    "role": "Médico",
+    "registration": "CRM/PB 5103",
+    "initials": "FC",
+    "bio": "Médico com atuação em Ginecologia, Obstetrícia, Cirurgia Geral e Clínica Geral, com experiência no acompanhamento e tratamento da endometriose. Graduado em Medicina pela Universidade Federal da Paraíba (UFPB), possui residência em Ginecologia e Obstetrícia, além de especializações em Ginecologia Oncológica pelo Hospital Sírio-Libanês e Ecografia em Ginecologia e Obstetrícia.",
+    "areas": [
+      "Ginecologia",
+      "Obstetrícia",
+      "Cirurgia Geral",
+      "Clínica Geral"
+    ],
+    "photo": "francisco"
+  }
+]
