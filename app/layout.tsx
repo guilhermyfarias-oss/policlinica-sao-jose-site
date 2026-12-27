@@ -48,7 +48,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     description: "Policlínica com consultas médicas em diferentes especialidades e exames laboratoriais em Bayeux, Paraíba.",
     image: `${siteUrl}/images/fachada-policlinica.png`,
     url: siteUrl,
-    telephone: "+55-83-2181-0721",
+    telephone: "+55-83-2177-1163",
     address: {
       "@type": "PostalAddress",
       streetAddress: "Avenida Liberdade, 2157 - Sesi",
