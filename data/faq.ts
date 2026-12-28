@@ -1,5 +1,5 @@
 export const faq = [
-  { q: "Como faço para agendar uma consulta?", a: "Entre em contato pelo WhatsApp. Nossa equipe poderá informar os profissionais, disponibilidade e orientações para o agendamento." },
+  { q: "Como faço para agendar uma consulta?", a: "Use o botão Agendar online para escolher o profissional e o horário. Se preferir, fale com a nossa equipe pelo WhatsApp." },
   { q: "Quais especialidades estão disponíveis?", a: "A Policlínica São José apresenta atendimento em Ortopedia e Traumatologia, Ginecologia e Obstetrícia, Clínica Geral, Pediatria, Psicologia e Psiquiatria. Consulte a equipe para confirmar os dias e horários." },
   { q: "A Policlínica realiza exames laboratoriais?", a: "Sim. Consulte a equipe sobre exames, preparo e disponibilidade." },
   { q: "A partir de que horário posso fazer meus exames?", a: "A partir das 6h, de segunda a sexta." },

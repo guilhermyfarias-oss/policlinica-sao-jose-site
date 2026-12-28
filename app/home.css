@@ -60,3 +60,7 @@
 @media(max-width:600px){.h-results{padding:22px}.h-results .h-btn{width:100%}}
 @media(min-width:1001px) and (max-width:1280px){.h-nav{gap:10px;font-size:.78rem}}
 @media(max-width:1180px){.h-nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#fff;padding:20px 5vw;font-size:.9rem}.h-nav.open{display:flex}.h-burger{display:block}}
+.h-book{display:inline-block;margin:6px 0 10px;padding:9px 16px;border-radius:30px;background:#0b4f5b;color:#fff;font-size:.8rem;font-weight:700}.h-link{font-weight:700}
+@media(min-width:1001px){.h .h-nav-book{display:none}}
+.h-card-actions{display:flex;flex-direction:column;align-items:center;gap:10px;min-height:66px;margin-top:8px}.h-card-actions .h-book{margin:0}.h-card-actions .h-link{color:#0b4f5b;font-size:.75rem;text-decoration:underline}.h-services .hot .h-book{background:#fff;color:#0b4f5b}.h-services .hot .h-link{color:#fff}
+.h-card-actions .h-link{display:inline-flex;align-items:center;gap:6px}
